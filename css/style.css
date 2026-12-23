@@ -3,9 +3,9 @@
    ============================================================ */
 
 :root{
-  --cream: #efece2;
-  --cream-2: #e8e3d5;
-  --card: #f7f5ec;
+  --cream: #dad5e1;/*efece2*/
+  --cream-2: #beb6c9;
+  --card: #f0e5ff;
   --navy: #1e2749;
   --navy-2: #171d3a;
   --navy-3: #262f57;
@@ -14,8 +14,8 @@
   --teal: #757895;
   --ink: #23262b;
   --muted: #767a80;
-  --line: #d8d3c2;
-  --line-soft: #e2ddcd;
+  --line: #c2c8d8;
+  --line-soft: #d8c5f3;
 
   --font-display: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
   --font-mono: 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace;
